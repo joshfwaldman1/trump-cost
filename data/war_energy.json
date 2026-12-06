@@ -1,13 +1,13 @@
 {
   "method": "Actual EIA weekly prices minus EIA Feb 2026 STEO pre-war forecast, times EIA weekly volumes, divided by 132.7M households (Census ACS 2024)",
   "war_start": "2026-03-01",
-  "through": "2026-12-05",
+  "through": "2026-12-06",
   "fuels": {
     "gasoline": {
       "latest_price_date": "2026-11-30",
-      "total_billion": 115.3,
-      "per_household": 869,
-      "household_share_per_household": 669,
+      "total_billion": 115.6,
+      "per_household": 871,
+      "household_share_per_household": 671,
       "latest_price": 3.505,
       "prewar_forecast_price": 2.6905,
       "by_month_per_household": {
@@ -20,14 +20,14 @@
         "2026-09": 114,
         "2026-10": 127,
         "2026-11": 95,
-        "2026-12": 11
+        "2026-12": 14
       }
     },
     "diesel": {
       "latest_price_date": "2026-11-30",
-      "total_billion": 95.1,
-      "per_household": 717,
-      "household_share_per_household": 341,
+      "total_billion": 95.4,
+      "per_household": 719,
+      "household_share_per_household": 342,
       "latest_price": 5.474,
       "prewar_forecast_price": 3.4041,
       "by_month_per_household": {
@@ -40,13 +40,13 @@
         "2026-09": 98,
         "2026-10": 116,
         "2026-11": 94,
-        "2026-12": 12
+        "2026-12": 15
       }
     },
     "jet": {
       "latest_price_date": "2026-12-01",
-      "total_billion": 38.4,
-      "per_household": 289,
+      "total_billion": 38.5,
+      "per_household": 290,
       "household_share_per_household": 117,
       "latest_price": 3.338,
       "prewar_forecast_price": 1.9192,
@@ -60,11 +60,11 @@
         "2026-09": 40,
         "2026-10": 44,
         "2026-11": 31,
-        "2026-12": 4
+        "2026-12": 5
       }
     }
   },
-  "gross_per_household": 1875,
-  "household_share_per_household": 1127,
-  "updated": "2026-12-05"
+  "gross_per_household": 1880,
+  "household_share_per_household": 1130,
+  "updated": "2026-12-06"
 }
